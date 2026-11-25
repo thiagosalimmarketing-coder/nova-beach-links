@@ -13,7 +13,7 @@
 <style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f3f5fa;font-family:system-ui,sans-serif}.c{background:#1a3066;color:#fff;border-radius:16px;padding:28px 32px;text-align:center}img{height:44px}a{color:#d7fd3f}</style>
 </head>
 <body>
-<div class="c"><img src="/logo-novabeach.png" alt="Nova Beach"><p>Abrindo…</p><noscript><p><a href="/?p=blackfriday">Toque aqui para continuar</a></p></noscript></div>
+<div class="c"><img src="/logo-novabeach.png" alt="Nova Beach"><p>Abrindo…</p><noscript><p><a href="/wa/black-friday/">Toque aqui para continuar</a></p></noscript></div>
 <script>
 // Atalho por canal: abre o quiz do hub ja na oferta, preservando UTMs do anuncio/stories.
 // Sem dado pessoal na URL. Origem padrao quando o link vem sem UTM: {"utm_source": "instagram", "utm_medium": "stories", "utm_campaign": "black-friday-manha", "utm_content": "stories"}
@@ -22,8 +22,7 @@
   var d = {"utm_source": "instagram", "utm_medium": "stories", "utm_campaign": "black-friday-manha", "utm_content": "stories"};
   if(!q.get('utm_source') && !q.get('fbclid')) Object.keys(d).forEach(function(k){ q.set(k, d[k]); });
   else Object.keys(d).forEach(function(k){ if(!q.get(k) && k!=='utm_source') q.set(k, d[k]); });
-  q.set('p','blackfriday');
-  location.replace('/?' + q.toString());
+  location.replace('/wa/black-friday/?' + q.toString());
 })();
 </script>
 </body>

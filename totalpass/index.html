@@ -22,9 +22,8 @@
   var d = {"utm_source": "link_direto", "utm_medium": "atalho", "utm_campaign": "totalpass", "utm_content": "link_curto"};
   if(!q.get('utm_source') && !q.get('fbclid')) Object.keys(d).forEach(function(k){ q.set(k, d[k]); });
   else Object.keys(d).forEach(function(k){ if(!q.get(k) && k!=='utm_source') q.set(k, d[k]); });
-  q.set('p','convenio');
   q.set('o','totalpass');
-  location.replace('/?' + q.toString());
+  location.replace('/wa/totalpass/?' + q.toString());
 })();
 </script>
 </body>
