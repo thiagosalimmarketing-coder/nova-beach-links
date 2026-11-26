@@ -27,6 +27,18 @@
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
 
   var body = document.body;
+
+  // ===== Evento encerrado =====
+  // data-expira="AAAA-MM-DD" no <body> = ultimo dia do evento (horario de Brasilia).
+  // Depois dessa data, quem cair num link antigo (anuncio, story, WhatsApp) vai pro hub.
+  try{
+    var EXPIRA = body.dataset.expira;
+    var HOJE = new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo'}).format(new Date());
+    if(EXPIRA && HOJE > EXPIRA){
+      window.location.replace('/?utm_source=evento-encerrado&utm_medium=redirect&utm_campaign=' + encodeURIComponent(body.dataset.slug || 'evento'));
+      return;
+    }
+  }catch(e){}
   var SLUG = body.dataset.slug || 'desconhecido';
   var CONTENT_NAME = body.dataset.contentName || SLUG;
   var DEF_MSG = body.dataset.defMsg || 'Oi! Quero saber mais sobre a Nova Beach';

@@ -508,7 +508,7 @@ fbq('track','PageView');
       <img class="hub-logo" src="logo-novabeach.png" alt="Nova Beach">
       <span class="hub-loc">Nova Campinas</span>
     </div>
-    <a href="/wa/black-friday/?utm_source=hub&utm_medium=banner&utm_campaign=black-friday-manha&utm_content=ate-30nov" class="tour-banner" style="background:linear-gradient(135deg,#0d0d0d 0%,#1f1f1f 100%);color:#ffffff;border:2px solid #d7fd3f" onclick="try{fbq('trackCustom','BlackFridayBannerClick',{source:'hub_home'});}catch(e){}">
+    <a href="/wa/black-friday/?utm_source=hub&utm_medium=banner&utm_campaign=black-friday-manha&utm_content=ate-30nov" class="tour-banner" data-expira="2026-11-30" style="background:linear-gradient(135deg,#0d0d0d 0%,#1f1f1f 100%);color:#ffffff;border:2px solid #d7fd3f" onclick="try{fbq('trackCustom','BlackFridayBannerClick',{source:'hub_home'});}catch(e){}">
       <span class="tour-tag" style="background:#d7fd3f;color:#0d0d0d">🔥 BLACK FRIDAY</span>
       <div class="tour-body">
         <strong style="color:#ffffff">Aulas da manhã a partir de R$ 300/mês</strong>
@@ -516,7 +516,7 @@ fbq('track','PageView');
       </div>
       <span class="tour-arrow" style="color:#d7fd3f">→</span>
     </a>
-    <a href="/wa/funcional-tc/?utm_source=hub&utm_medium=banner&utm_campaign=funcional-thomaz-castilho&utm_content=13dez" class="tour-banner" style="background:linear-gradient(135deg,#d7fd3f 0%,#9ed11f 100%);color:#0d0d0d" onclick="try{fbq('trackCustom','FuncionalTCBannerClick',{source:'hub_home'});}catch(e){}">
+    <a href="/wa/funcional-tc/?utm_source=hub&utm_medium=banner&utm_campaign=funcional-thomaz-castilho&utm_content=13dez" class="tour-banner" data-expira="2026-12-13" style="background:linear-gradient(135deg,#d7fd3f 0%,#9ed11f 100%);color:#0d0d0d" onclick="try{fbq('trackCustom','FuncionalTCBannerClick',{source:'hub_home'});}catch(e){}">
       <span class="tour-tag" style="background:#0d0d0d;color:#d7fd3f">💪 13/12</span>
       <div class="tour-body">
         <strong>Experiência Funcional · Team Thomaz Castilho</strong>
@@ -524,7 +524,7 @@ fbq('track','PageView');
       </div>
       <span class="tour-arrow" style="color:#0d0d0d">→</span>
     </a>
-    <a href="/wa/pilates/?utm_source=hub&utm_medium=banner&utm_campaign=mat-pilates-areia&utm_content=harmony-06dez" class="tour-banner" style="background:linear-gradient(135deg,#c9b3ff 0%,#8a6dff 100%);color:#1a1033" onclick="try{fbq('trackCustom','PilatesBannerClick',{source:'hub_home'});}catch(e){}">
+    <a href="/wa/pilates/?utm_source=hub&utm_medium=banner&utm_campaign=mat-pilates-areia&utm_content=harmony-06dez" class="tour-banner" data-expira="2026-12-06" style="background:linear-gradient(135deg,#c9b3ff 0%,#8a6dff 100%);color:#1a1033" onclick="try{fbq('trackCustom','PilatesBannerClick',{source:'hub_home'});}catch(e){}">
       <span class="tour-tag" style="background:#1a1033;color:#c9b3ff">🧘‍♀️ 06/12</span>
       <div class="tour-body">
         <strong>Mat Pilates na Areia · Harmony Experience</strong>
@@ -533,14 +533,18 @@ fbq('track','PageView');
       <span class="tour-arrow" style="color:#1a1033">→</span>
     </a>
 
-    <a href="/aniversario-nova-beach/" class="tour-banner" style="background:linear-gradient(135deg,#d7fd3f 0%,#aed631 100%);color:var(--nb-navy)" onclick="try{fbq('trackCustom','AniversarioBannerClick',{source:'hub_home'});}catch(e){}">
-      <span class="tour-tag" style="background:var(--nb-navy);color:var(--nb-accent)">🎉 19/11</span>
-      <div class="tour-body">
-        <strong>5 Anos Nova Beach · Otávio &amp; Raphael</strong>
-        <span style="color:var(--nb-navy);opacity:0.75">Quarta · inscrições pelo Byma</span>
-      </div>
-      <span class="tour-arrow" style="color:var(--nb-navy)">→</span>
-    </a>
+
+    <script>
+    // Banners de evento somem sozinhos: data-expira = ultimo dia em que o banner aparece (horario de Brasilia).
+    (function(){
+      try{
+        var hoje=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo'}).format(new Date());
+        document.querySelectorAll('[data-expira]').forEach(function(el){
+          if(hoje>el.getAttribute('data-expira')) el.parentNode.removeChild(el);
+        });
+      }catch(e){}
+    })();
+    </script>
 
     <div class="trust-row">
       <div class="trust-item"><strong>5</strong> quadras</div>
