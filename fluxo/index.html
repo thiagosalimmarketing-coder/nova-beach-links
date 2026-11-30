@@ -739,22 +739,22 @@
       <h1>Fluxo <em>NOVA</em> — todo lead passa pela IA antes do humano</h1>
       <p class="lead">Arquitetura unificada de atendimento: anúncios, site e bio caem no mesmo agente. A NOVA qualifica em até 3 perguntas e só encaminha para o time humano quando há intenção clara de fechar.</p>
       <div class="meta-strip">
-        <span>Versão <strong>2026-11-02</strong></span>
+        <span>Versão <strong>2026-11-30</strong></span>
         <span>Pixel <strong>1397968278475446</strong></span>
         <span>Domínio <strong>links.novabeachcampinas.com.br</strong></span>
-        <span>IA <strong>+55 19 99455-7698</strong> · em ativação</span>
+        <span>IA <strong>+55 19 99455-7698</strong> · fora do ar</span>
         <span>CRM <strong>+55 19 98972-5983</strong> · ativo</span>
         <span>Humano BT <strong>+55 19 99557-5156</strong> · ativo</span>
-        <span>Humano Eventos <strong>+55 19 99917-8194</strong> · em ativação</span>
+        <span>Eventos <strong>99917-8194</strong> · desativado → tudo no 5156</span>
       </div>
     </header>
 
     <div class="status-banner">
-      <span class="sb-tag">Status operacional · 02/11/2026</span>
-      <span class="sb-title">Fluxo rodando parcialmente — 2 pontos ainda não estão ativos</span>
+      <span class="sb-tag">Status operacional · 30/11/2026</span>
+      <span class="sb-title">Todas as rotas ativas — 100% dos cliques caem na recepção (5156)</span>
       <span class="sb-body">
         <strong>Ativos hoje:</strong> hub <code>links.novabeachcampinas.com.br</code>, pixel Meta trackeando Lead/Purchase, CRM Reportana <code>19 98972-5983</code> disparando reativação e Humano BT <code>19 99557-5156</code> recebendo leads qualificados.<br>
-        <strong>Em ativação:</strong> IA NOVA (Agi Genies) <code>19 99455-7698</code> e Humano Eventos <code>19 99917-8194</code>. Enquanto esses dois não entram no ar, os leads de ads/site/bio seguem direto pro Humano BT via <code>wa.me/5519995575156</code>, sem a camada de qualificação da IA e sem rota dedicada pra Eventos.
+        <strong>Fora do ar:</strong> IA NOVA (Agi Genies) <code>19 99455-7698</code> ainda não ativada, e a linha de Eventos <code>19 99917-8194</code> foi <strong>desativada em 30/11/2026</strong> (não atende mais). Por isso <strong>todas</strong> as rotas (raiz, /ads, /site, /handoff, /crm e /wa) levam para a recepção <code>wa.me/5519995575156</code>, incluindo Day Use Empresarial, aniversário e o botão "Falar com atendimento Eventos". O pixel continua disparando Lead/Purchase normalmente.
       </span>
     </div>
 
@@ -780,8 +780,8 @@
       <div class="num-card num-eventos num-inactive">
         <div class="num-badge">🎉 Humano · Eventos</div>
         <div class="num-role">Atendimento Eventos & Aulão</div>
-        <div class="num-phone">+55 19 99917-8194</div>
-        <div class="num-caption">Vai cuidar de Day Use Empresarial, aulão funcional pontual e reservas de aniversário. Também recebe qualificado pela IA. <strong>Linha ainda não ativada — demandas de evento seguem pelo Humano BT.</strong></div>
+        <div class="num-phone"><s>+55 19 99917-8194</s> → 5156</div>
+        <div class="num-caption"><strong>Linha desativada em 30/11/2026 — não atende mais.</strong> Day Use Empresarial, aniversários e eventos agora caem na recepção (5156).</div>
       </div>
     </div>
 
@@ -826,7 +826,7 @@ flowchart TD
     G4 --> K
     G5 --> K
 
-    GE1 --> KE["🎉 HUMANO · Eventos<br/><b>+55 19 99917-8194</b><br/>fecha Day Use, aulão, reservas"]:::human-ev
+    GE1 --> KE["🎉 HUMANO · Eventos<br/><b>recepção 5156</b><br/>(8194 desativado)<br/>fecha Day Use, eventos, reservas"]:::human-ev
     GE2 --> KE
 
     CRM -.->|"lead clica<br/>'Quero saber mais'<br/>(/crm/saber-mais)"| C
@@ -1141,14 +1141,14 @@ flowchart TD
     </section>
 
     <section>
-      <h2><span class="num">07</span>Todos os links (36 rotas)</h2>
-      <p class="h2-sub">Cada linha mostra o endereço atual no Vercel e como vai ficar depois do apontamento DNS. Nada precisa ser refeito — os endereços novos são aliases do domínio próprio pros mesmos destinos.</p>
+      <h2><span class="num">07</span>Todos os links (36 rotas + /wa/*)</h2>
+      <p class="h2-sub">A coluna "Vai para" mostra o destino <strong>planejado</strong>. <strong>Hoje (30/11/2026) todas as rotas caem na recepção 5156</strong>: a IA ainda não está no ar e o número de Eventos (8194) foi desativado. Os endereços nova-beach-links.vercel.app redirecionam (301) para links.novabeachcampinas.com.br.</p>
 
       <div class="links-legend">
-        <span class="lp lp-ai">🤖 IA · 7698</span>
+        <span class="lp lp-ai">🤖 IA · 7698 (fora do ar → 5156)</span>
         <span class="lp lp-crm">🔄 CRM · 5983</span>
         <span class="lp lp-hbt">👤 Humano BT · 5156</span>
-        <span class="lp lp-hev">🎉 Humano Eventos · 8194</span>
+        <span class="lp lp-hev">🎉 Eventos · 8194 desativado → 5156</span>
         <span class="lp lp-lead">Lead</span>
         <span class="lp lp-purchase">Purchase</span>
       </div>
@@ -1209,8 +1209,8 @@ flowchart TD
           <tr><td><code>/handoff/experimental</code></td><td><span class="lp lp-hbt">Humano BT</span></td><td><span class="lp lp-purchase">Purchase</span></td><td>Confirmar experimental</td></tr>
           <tr><td><code>/handoff/quadra</code></td><td><span class="lp lp-hbt">Humano BT</span></td><td><span class="lp lp-purchase">Purchase</span></td><td>Reservar quadra</td></tr>
           <tr><td><code>/handoff/day-use-individual</code></td><td><span class="lp lp-hbt">Humano BT</span></td><td><span class="lp lp-purchase">Purchase</span></td><td>Reservar Day Use Individual</td></tr>
-          <tr><td><code>/handoff/reservas</code></td><td><span class="lp lp-hev">Humano Eventos</span></td><td><span class="lp lp-purchase">Purchase</span></td><td>Day Use Empresarial</td></tr>
-          <tr><td><code>/handoff/aniversario</code></td><td><span class="lp lp-hev">Humano Eventos</span></td><td><span class="lp lp-purchase">Purchase</span></td><td>Aniversário / evento</td></tr>
+          <tr><td><code>/handoff/reservas</code></td><td><span class="lp lp-hev">Recepção 5156</span></td><td><span class="lp lp-purchase">Purchase</span></td><td>Day Use Empresarial</td></tr>
+          <tr><td><code>/handoff/aniversario</code></td><td><span class="lp lp-hev">Recepção 5156</span></td><td><span class="lp lp-purchase">Purchase</span></td><td>Aniversário / evento</td></tr>
         </tbody>
       </table>
 
@@ -1220,7 +1220,7 @@ flowchart TD
         <tbody>
           <tr><td><code>/crm/saber-mais</code></td><td><span class="lp lp-ai">IA</span></td><td><span class="lp lp-lead">Lead</span></td><td>Botão "Quero saber mais"</td></tr>
           <tr><td><code>/crm/falar-humano-bt</code></td><td><span class="lp lp-hbt">Humano BT</span></td><td><span class="lp lp-purchase">Purchase</span></td><td>Botão "Falar com atendimento BT"</td></tr>
-          <tr><td><code>/crm/falar-humano-eventos</code></td><td><span class="lp lp-hev">Humano Eventos</span></td><td><span class="lp lp-purchase">Purchase</span></td><td>Botão "Falar com atendimento Eventos"</td></tr>
+          <tr><td><code>/crm/falar-humano-eventos</code></td><td><span class="lp lp-hev">Recepção 5156</span></td><td><span class="lp lp-purchase">Purchase</span></td><td>Botão "Falar com atendimento Eventos"</td></tr>
         </tbody>
       </table>
 
@@ -1241,6 +1241,31 @@ flowchart TD
     <section>
       <h2><span class="num">08</span>UTMs recomendadas</h2>
       <p class="h2-sub">As URLs Vercel não vêm com UTMs cravadas de propósito — o parâmetro varia por criativo e campanha. Abaixo o padrão que usamos: cada anúncio ou botão do site adiciona a UTM na hora, e o pixel do Meta continua rastreando sem depender disso.</p>
+
+            <h3 class="links-group-title">/wa/* — rotas do hub (quiz e banners de eventos) · todas na recepção 5156</h3>
+      <table class="links-table">
+        <thead><tr><th>Slug</th><th>Vai para</th><th>Evento</th><th>Uso</th></tr></thead>
+        <tbody>
+          <tr><td><code>/wa/bt-1x</code></td><td><span class="lp lp-hbt">Recepção 5156</span></td><td><span class="lp lp-lead">Lead</span></td><td>Quiz · plano BT 1x</td></tr>
+          <tr><td><code>/wa/bt-2x</code></td><td><span class="lp lp-hbt">Recepção 5156</span></td><td><span class="lp lp-lead">Lead</span></td><td>Quiz · plano BT 2x</td></tr>
+          <tr><td><code>/wa/clubinho</code></td><td><span class="lp lp-hbt">Recepção 5156</span></td><td><span class="lp lp-lead">Lead</span></td><td>Quiz · Clubinho</td></tr>
+          <tr><td><code>/wa/experimental</code></td><td><span class="lp lp-hbt">Recepção 5156</span></td><td><span class="lp lp-lead">Lead</span></td><td>Quiz · aula experimental</td></tr>
+          <tr><td><code>/wa/quadra</code></td><td><span class="lp lp-hbt">Recepção 5156</span></td><td><span class="lp lp-lead">Lead</span></td><td>Quiz · quadra avulsa</td></tr>
+          <tr><td><code>/wa/day-use-individual</code></td><td><span class="lp lp-hbt">Recepção 5156</span></td><td><span class="lp lp-lead">Lead</span></td><td>Quiz · Day Use Individual</td></tr>
+          <tr><td><code>/wa/empresarial</code></td><td><span class="lp lp-hbt">Recepção 5156</span></td><td><span class="lp lp-lead">Lead</span></td><td>Quiz · Day Use Empresarial</td></tr>
+          <tr><td><code>/wa/aniversario</code></td><td><span class="lp lp-hbt">Recepção 5156</span></td><td><span class="lp lp-lead">Lead</span></td><td>Quiz · aniversário</td></tr>
+          <tr><td><code>/wa/confrater</code></td><td><span class="lp lp-hbt">Recepção 5156</span></td><td><span class="lp lp-lead">Lead</span></td><td>Quiz · confraternização</td></tr>
+          <tr><td><code>/wa/aulao</code></td><td><span class="lp lp-hbt">Recepção 5156</span></td><td><span class="lp lp-lead">Lead</span></td><td>Quiz · aulão</td></tr>
+          <tr><td><code>/wa/wellhub</code></td><td><span class="lp lp-hbt">Recepção 5156</span></td><td><span class="lp lp-lead">Lead</span></td><td>Quiz · Wellhub</td></tr>
+          <tr><td><code>/wa/totalpass</code></td><td><span class="lp lp-hbt">Recepção 5156</span></td><td><span class="lp lp-lead">Lead</span></td><td>Quiz · TotalPass</td></tr>
+          <tr><td><code>/wa/ct360</code></td><td><span class="lp lp-hbt">Recepção 5156</span></td><td><span class="lp lp-lead">Lead</span></td><td>Quiz · CT NB360</td></tr>
+          <tr><td><code>/wa/patrocinio</code></td><td><span class="lp lp-hbt">Recepção 5156</span></td><td><span class="lp lp-lead">Lead</span></td><td>Patrocínio</td></tr>
+          <tr><td><code>/wa/contato</code></td><td><span class="lp lp-hbt">Recepção 5156</span></td><td><span class="lp lp-lead">Lead</span></td><td>Contato genérico</td></tr>
+          <tr><td><code>/wa/black-friday</code></td><td><span class="lp lp-hbt">Recepção 5156</span></td><td><span class="lp lp-lead">Lead</span></td><td>Banner Black Friday (expira 30/11)</td></tr>
+          <tr><td><code>/wa/pilates</code></td><td><span class="lp lp-hbt">Recepção 5156</span></td><td><span class="lp lp-lead">Lead</span></td><td>Banner Mat Pilates 06/12 (expira 06/12)</td></tr>
+          <tr><td><code>/wa/funcional-tc</code></td><td><span class="lp lp-hbt">Recepção 5156</span></td><td><span class="lp lp-lead">Lead</span></td><td>Banner Funcional Thomaz Castilho 13/12 (expira 13/12)</td></tr>
+        </tbody>
+      </table>
 
       <h3 class="links-group-title">Padrão para Meta Ads (/ads/*)</h3>
       <table class="links-table">
@@ -1318,14 +1343,14 @@ flowchart TD
           <div><strong>NOVA (IA · Agi Genies)</strong>+55 19 99455-7698</div>
           <div><strong>CRM (Reportana)</strong>+55 19 98972-5983</div>
           <div><strong>Humano Beach Tennis</strong>+55 19 99557-5156</div>
-          <div><strong>Humano Eventos</strong>+55 19 99917-8194</div>
+          <div><strong>Humano Eventos</strong>8194 desativado (30/11/2026) → recepção 5156</div>
           <div><strong>Pixel Meta</strong>1397968278475446</div>
         </div>
       </div>
     </details>
 
     <footer>
-      Nova Beach Campinas · Documento vivo · Última atualização 2026-09-28 · Migração para links.novabeachcampinas.com.br em setembro-outubro/2026
+      Nova Beach Campinas · Documento vivo · Última atualização 2026-11-30 · Migração para links.novabeachcampinas.com.br em setembro-outubro/2026
     </footer>
   </div>
 

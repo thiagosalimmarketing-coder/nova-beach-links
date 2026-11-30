@@ -11,7 +11,7 @@
 # Numbers:
 #   5519989725983 — AI (Agi Genies) — receives ads/* qualified flows
 #   5519995575156 — Human atendimento — receives all site/*, handoff/*, quadra, reservas
-#   5519999178194 — Funcional na Areia (dedicated number)
+#   5519999178194 — DESATIVADO 30/11/2026 (eventos/funcional agora caem no 5156)
 #
 # Pixel signal quality: Lead/Purchase/Schedule fire INSIDE the setTimeout callback,
 # just before redirect. This filters bots/crawlers and page loads that never
@@ -31,7 +31,8 @@ PIXEL="1397968278475446"
 AI_PHONE="5519994557698"
 CRM_PHONE="5519989725983"
 HUMAN_PHONE="5519995575156"
-FUNCIONAL_PHONE="5519999178194"
+# 2026-11-30: 8194 (eventos/funcional) nao atende mais -> tudo vai para a recepcao 5156
+FUNCIONAL_PHONE="${HUMAN_PHONE}"
 
 # ─────────────────────────────────────────────────────────────
 # CHAVE DA IA (2026-10-16): a NOVA (Agi Genies) ainda NAO esta no ar.
