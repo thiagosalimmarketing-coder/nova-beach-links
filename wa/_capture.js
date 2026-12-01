@@ -328,8 +328,8 @@
     }).join('');
     return (
       '<img class="logo" src="/logo-novabeach.png" alt="Nova Beach">' +
-      '<h2 style="color:#fff;font-size:18px;margin:6px 0 2px;text-align:center;font-weight:800">Antes de abrir o WhatsApp</h2>' +
-      '<p style="color:rgba(255,255,255,0.7);font-size:13px;margin-bottom:12px;text-align:center">Deixa teu contato pra gente responder rapidinho 👇</p>' +
+      '<h2 style="color:#fff;font-size:18px;margin:6px 0 2px;text-align:center;font-weight:800">' + (body.dataset.formTitle || 'Antes de abrir o WhatsApp') + '</h2>' +
+      '<p style="color:rgba(255,255,255,0.7);font-size:13px;margin-bottom:12px;text-align:center">' + (body.dataset.formSub || 'Deixa teu contato pra gente responder rapidinho 👇') + '</p>' +
       '<form id="nb-capture-form" style="display:flex;flex-direction:column;gap:10px;width:100%;max-width:320px">' +
         inp('nome','Seu nome', 'text', true) +
         inp('tel','WhatsApp (com DDD)', 'tel', true) +
