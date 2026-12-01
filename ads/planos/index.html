@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Planos de Beach Tennis · Nova Beach</title>
+<meta name="description" content="Planos de beach tennis 1x ou 2x por semana. Mensal, trimestral ou semestral.">
+<meta property="og:title" content="Planos de Beach Tennis · Nova Beach">
+<meta property="og:description" content="Planos de beach tennis 1x ou 2x por semana. Mensal, trimestral ou semestral.">
+<meta property="og:image" content="https://links.novabeachcampinas.com.br/logo-novabeach.png">
+<meta property="og:url" content="https://links.novabeachcampinas.com.br/ads/planos/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f3f5fa;font-family:system-ui,sans-serif}.c{background:#1a3066;color:#fff;border-radius:16px;padding:28px 32px;text-align:center}img{height:44px}a{color:#d7fd3f}</style>
+</head>
+<body>
+<div class="c"><img src="/logo-novabeach.png" alt="Nova Beach"><p>Abrindo…</p><noscript><p><a href="/wa/planos/">Toque aqui para continuar</a></p></noscript></div>
+<script>
+// Anuncio Planos: vai direto ao formulario curto /wa/planos (Lead na hora), preservando UTMs.
+// Sem dado pessoal na URL. Origem padrao quando o link vem sem UTM: {"utm_source": "meta", "utm_medium": "paid", "utm_campaign": "planos-beach-tennis", "utm_content": "anuncio"}
+(function(){
+  var q = new URLSearchParams(location.search);
+  var d = {"utm_source": "meta", "utm_medium": "paid", "utm_campaign": "planos-beach-tennis", "utm_content": "anuncio"};
+  if(!q.get('utm_source') && !q.get('fbclid')) Object.keys(d).forEach(function(k){ q.set(k, d[k]); });
+  else Object.keys(d).forEach(function(k){ if(!q.get(k) && k!=='utm_source') q.set(k, d[k]); });
+  location.replace('/wa/planos/?' + q.toString());
+})();
+</script>
+</body>
+</html>
